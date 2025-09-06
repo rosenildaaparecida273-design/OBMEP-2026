@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classificados - OBMEP 2025</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff;
+      color: #000;
+    }
+
+    /* Banner topo */
+    .banner {
+      background: #000;
+      text-align: center;
+      padding: 10px 0;
+    }
+    .banner img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Conteúdo */
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .box {
+      border: 1px solid #f2e3a6;
+      background: #fff9e6;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+    .box h3 {
+      margin-top: 0;
+      background: #d9a300;
+      color: #fff;
+      padding: 6px 10px;
+      display: inline-block;
+      border-radius: 2px;
+      font-size: 14px;
+    }
+
+    /* Lista de classificados */
+    h2 {
+      margin-top: 30px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .card {
+      border: 1px solid #ddd;
+      margin-bottom: 20px;
+      text-align: center; /* Centraliza conteúdo dentro do card */
+      padding: 10px;
+    }
+    .row {
+      padding: 10px;
+      font-weight: bold;
+      background: #f2f2f2;
+      border-bottom: 1px solid #ddd;
+    }
+    .row.value {
+      background: #fff;
+      font-weight: normal;
+    }
+
+    /* Botão Imprimir Cartão */
+    .print-btn {
+      display: inline-block; /* Centraliza botão */
+      background: #555;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      font-weight: bold;
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+
+    /* Botão cadastrar professor */
+    .btn {
+      display: inline-block;
+      background: #444;
+      color: #fff;
+      padding: 10px 15px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    /* Barra de cookies */
+    .cookies {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #2e86c1;
+      color: #fff;
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .cookies a, .cookies button {
+      margin-left: 10px;
+      background: none;
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="https://i.ibb.co/vLzQDs7/obmep-banner.png" alt="OBMEP 2025">
+  </div>
+
+  <!-- Conteúdo -->
+  <div class="container">
+
+    <p><strong>Escola:</strong> EM DR CUSTODIO DE PAULA RODRIGUES</p>
+    <p><a href="#" class="btn">CADASTRAR PROFESSOR</a></p>
+
+    <h2>Relação dos Alunos Classificados</h2>
+    <p><strong>Código:</strong> 31305855 &nbsp; <strong>UF / Município:</strong> ABRE CAMPO / MG</p>
+
+    <div class="box">
+      <h3>Local de Prova</h3>
+      <p><strong>Centro de Aplicação:</strong> EE ABRE CAMPO</p>
+      <p><strong>Endereço:</strong> TRAVESSA SANTANA, S/Nº, CENTRO, ABRE CAMPO, MG</p>
+    </div>
+
+    <div class="box">
+      <h3>Calendário</h3>
+      <p><strong>Período de solicitação de tratamento especial</strong><br> De 01 a 22 de agosto</p>
+      <p><strong>Divulgação dos locais de prova</strong><br> Dia 28 de agosto - quinta-feira - 10:00h (Horário de Brasília)</p>
+      <p><strong>Data/Hora da Prova</strong><br> Dia 25 de outubro - sábado - 14:30h (Horário de Brasília)</p>
+    </div>
+
+    <!-- ================= NÍVEL 1 ================= -->
+    <h2>CLASSIFICADOS(AS) ALUNOS(AS) - NÍVEL 1 (4 ALUNOS)</h2>
+
+    <!-- Bianca -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855100088</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">BIANCA CUNHA LIMA</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-01</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- Davi Lucas -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855100549</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">DAVI LUCAS PAULINO DA COSTA</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-01</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- David Queiroz -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855100057</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">DAVID QUEIROZ SILVA</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-01</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- Nathan -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855100099</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">NATHAN FIALHO LIMA</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-01</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- ================= NÍVEL 2 ================= -->
+    <h2>CLASSIFICADOS(AS) ALUNOS(AS) - NÍVEL 2 (4 ALUNOS)</h2>
+
+    <!-- Gleno -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855200443</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">GLENO H MARTINS G DE MIRANDA</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-02</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- Marciel -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855200441</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">MARCIEL VIEIRA REIS</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-02</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- Maria Eduarda -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855200444</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">MARIA EDUARDA SAMPAIO MENDES</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-02</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+    <!-- Sibelly -->
+    <div class="card">
+      <div class="row">Código</div>
+      <div class="row value">MG31305855200442</div>
+      <div class="row">Nome do Aluno</div>
+      <div class="row value">SIBELLY LIMA GOMES</div>
+      <div class="row">Sala de Prova na 2ª fase</div>
+      <div class="row value">Sala-02</div>
+      <a href="#" class="print-btn">Imprimir Cartão</a>
+    </div>
+
+  </div>
+
+  <!-- Barra de cookies -->
+  <div class="cookies">
+    Usamos cookies para garantir que você obtenha a melhor experiência em nosso site.
+    <a href="#">CONFIGURAÇÕES DE COOKIES</a>
+    <button>REJEITAR COOKIES</button>
+  </div>
+
+</body>
+</html>
